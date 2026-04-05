@@ -1,0 +1,21 @@
+server:
+    port: 8080
+
+grpc:
+    server:
+        port: 9090
+        address: 0.0.0.0
+
+spring:
+    application:
+        name: live-stock-dashboard
+
+    data:
+        redis:
+            host: ${SPRING_REDIS_HOST:localhost}
+        
+    datasource:
+        url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/stockdb}
+        username: postgres
+        password: postgres
+    

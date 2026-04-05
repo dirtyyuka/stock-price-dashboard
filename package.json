@@ -1,0 +1,11 @@
+{
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run gateway\" \"npm run frontend\"",
+    "server": "cd gateway && node grpcClient.js",
+    "gateway": "cd gateway && node server.js",
+    "frontend": "cd front-end && npm run dev"
+  }
+}
